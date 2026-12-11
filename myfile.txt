@@ -1,8 +1,6 @@
 this is my first git lab
-<<<<<<< HEAD
 new work in progress
-=======
+
 git lab
 hi deepa
->>>>>>> f9f15a2d2ab421bf713a88d9a0d3f6b0fb456edb
 hii deepa
