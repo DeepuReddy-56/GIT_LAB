@@ -1,1 +1,12 @@
 this is my first git lab
+<<<<<<< HEAD
+=======
+new work in progress
+
+git lab
+hi deepa
+hii deepa
+hello deepa
+hey
+hii
+>>>>>>> 3926e4c8b98c3c557b0c4f24a9e00ba5381f37bd
